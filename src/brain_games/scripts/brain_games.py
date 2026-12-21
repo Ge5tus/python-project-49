@@ -1,3 +1,4 @@
+# скрипт (точка входа) для запуска игры
 from brain_games.cli import welcome_user
 
 

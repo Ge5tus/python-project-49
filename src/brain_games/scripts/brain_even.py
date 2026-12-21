@@ -1,8 +1,10 @@
-from brain_games.games.even import play_even
+# скрипт (точка входа)
+from brain_games.engine import run_game
+from brain_games.games import even
 
 
 def main():
-    play_even()
+    run_game(even)
 
 
 if __name__ == "__main__":

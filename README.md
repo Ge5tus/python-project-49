@@ -26,6 +26,10 @@ cd python-project-49
 
 [![asciicast](https://asciinema.org/a/WaaHGXexIAiLdQqs.svg)](https://asciinema.org/a/WaaHGXexIAiLdQqs)
 
+### Калькулятор
+
+[![asciicast](https://asciinema.org/a/HHmCRF6onhajjUKc.svg)](https://asciinema.org/a/HHmCRF6onhajjUKc)
+
 ---
 
 <details>
