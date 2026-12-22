@@ -30,6 +30,9 @@ cd python-project-49
 
 [![asciicast](https://asciinema.org/a/HHmCRF6onhajjUKc.svg)](https://asciinema.org/a/HHmCRF6onhajjUKc)
 
+### НОД
+
+[![asciicast](https://asciinema.org/a/TTxKfNiWzeT1iBir.svg)](https://asciinema.org/a/TTxKfNiWzeT1iBir)
 ---
 
 <details>
