@@ -33,6 +33,11 @@ cd python-project-49
 ### НОД
 
 [![asciicast](https://asciinema.org/a/TTxKfNiWzeT1iBir.svg)](https://asciinema.org/a/TTxKfNiWzeT1iBir)
+
+### Арифметическая прогрессия
+
+[![asciicast](https://asciinema.org/a/2341G2KWpy3idLS0.svg)](https://asciinema.org/a/2341G2KWpy3idLS0)
+
 ---
 
 <details>
