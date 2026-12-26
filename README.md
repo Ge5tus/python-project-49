@@ -38,6 +38,10 @@ cd python-project-49
 
 [![asciicast](https://asciinema.org/a/2341G2KWpy3idLS0.svg)](https://asciinema.org/a/2341G2KWpy3idLS0)
 
+### Простое ли число?
+
+[![asciicast](https://asciinema.org/a/Fp6bw2IDGVdml6AC.svg)](https://asciinema.org/a/Fp6bw2IDGVdml6AC)
+
 ---
 
 <details>
